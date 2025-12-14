@@ -1,0 +1,23 @@
+[project]
+name = "ravex-sol-tx-builder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "christianfm10", email = "christian.flores@dekoding.pe" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "base58>=2.1.1",
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.1",
+    "solana>=0.36.10",
+    "solders>=0.27.1",
+]
+
+[project.scripts]
+ravex-sol-tx-builder = "ravex_sol_tx_builder:main"
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
